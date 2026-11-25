@@ -1,0 +1,8 @@
+# Request: switch the robot's operating mode.
+uint8  mode        # one of RobotStatus.MODE_* constants
+string reason      # who/why, for the log (e.g. "operator", "battery guard")
+---
+# Response
+bool   success
+string message     # human-readable explanation, especially on failure
+uint8  previous_mode

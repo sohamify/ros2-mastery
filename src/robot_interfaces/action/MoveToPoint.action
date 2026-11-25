@@ -1,0 +1,15 @@
+# ---------- Goal ----------
+float64 x                  # target position (m)
+float64 y
+float64 tolerance          # m; 0 = use the server default
+---
+# ---------- Result ----------
+bool    success
+float64 final_distance     # m from the target when the goal ended
+float64 elapsed_sec
+string  message
+---
+# ---------- Feedback ----------
+float64 distance_remaining # m
+float64 current_x
+float64 current_y

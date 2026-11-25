@@ -1,0 +1,15 @@
+/move_to_point_server:
+  ros__parameters:
+    control_rate_hz: 20
+    default_tolerance: 0.1
+    feedback_period: 0.2
+    goal_timeout: 30.0
+    kp_angular: 0.5
+    kp_linear: 1.5
+    max_angular_speed: 3.0
+    max_linear_speed: 2.0
+    start_type_description_service: true
+    use_sim_time: false
+    world_max: 10.5
+    world_min: 0.5
+
