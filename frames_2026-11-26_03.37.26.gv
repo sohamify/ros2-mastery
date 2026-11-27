@@ -1,0 +1,9 @@
+digraph G {
+"world" -> "turtle1"[label=" Broadcaster: default_authority\nAverage rate: 62.692\nBuffer length: 5.056\nMost recent transform: 1795664246.06174\nOldest transform: 1795664241.00525\n"];
+"turtle1" -> "turtle1_camera"[label=" Broadcaster: default_authority\nAverage rate: 10000.0\nBuffer length: 0.0\nMost recent transform: 0.0\nOldest transform: 0.0\n"];
+"world" -> "turtle2"[label=" Broadcaster: default_authority\nAverage rate: 62.69\nBuffer length: 5.041\nMost recent transform: 1795664246.061506\nOldest transform: 1795664241.020792\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1795664246.0741389"[ shape=plaintext ] ;
+}->"world";
+}

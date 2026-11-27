@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<robot name="mini">
+  <link name="base_link">
+    <visual>
+      <origin xyz="0 0 0.04" rpy="0 0 0"/>
+      <geometry><box size="0.4 0.3 0.08"/></geometry>
+    </visual>
+  </link>
+
+  <link name="left_wheel_link">
+    <visual>
+      <geometry><cylinder radius="0.05" length="0.04"/></geometry>
+    </visual>
+  </link>
+
+  <joint name="left_wheel_joint" type="continuous">
+    <parent link="base_link"/>
+    <child link="left_wheel_link"/>
+    <origin xyz="0 0.175 0" rpy="-1.5708 0 0"/>
+    <axis xyz="0 0 1"/>
+  </joint>
+</robot>
