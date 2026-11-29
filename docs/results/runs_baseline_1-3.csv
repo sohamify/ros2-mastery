@@ -1,0 +1,4 @@
+run,started,success,total_time_s,failure_reason,to_target_ok,to_target_time_s,to_target_attempts,to_target_recoveries,photos_saved,home_ok,home_time_s,home_attempts,home_recoveries
+1,2026-11-29 05:25:50,True,23.2,,True,6.9,1,0,4,True,8.6,1,0
+2,2026-11-29 05:26:54,True,22.1,,True,5.9,1,0,4,True,8.6,1,0
+3,2026-11-29 05:27:48,True,22.2,,True,6.1,1,0,4,True,8.6,1,0

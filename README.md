@@ -2,7 +2,8 @@
 
 **ROS 2 Jazzy · Nav2 · slam_toolbox · AMCL · Gazebo Harmonic · Python · C++ · Docker**
 
-![Nav2 driving my_bot to the survey point](docs/demo.gif)
+![Nav2 driving my_bot to the survey point](docs/demo_2.gif)
+![RViz2 setup](docs/demo_1.gif) 
 
 A differential-drive robot, built from scratch in URDF/Xacro, that maps a room with SLAM,
 localizes with AMCL, drives to a survey point with Nav2, takes four photos (one in each direction)
