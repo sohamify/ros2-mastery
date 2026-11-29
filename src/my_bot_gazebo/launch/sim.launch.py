@@ -8,7 +8,7 @@ from launch.launch_description_sources import PythonLaunchDescriptionSource
 from launch.substitutions import Command, LaunchConfiguration
 from launch_ros.actions import Node
 from launch_ros.parameter_descriptions import ParameterValue
-
+from launch.conditions import IfCondition, UnlessCondition
 
 def generate_launch_description():
     desc_share = get_package_share_directory('my_bot_description')
@@ -54,7 +54,17 @@ def generate_launch_description():
         package='rviz2', executable='rviz2', arguments=['-d', rviz_config],
         parameters=[{'use_sim_time': True}],
         condition=IfCondition(use_rviz))
+    headless = LaunchConfiguration('headless')
+    gz_launch = os.path.join(ros_gz_sim_share, 'launch', 'gz_sim.launch.py')
 
+    gazebo_gui = IncludeLaunchDescription(
+        PythonLaunchDescriptionSource(gz_launch),
+        launch_arguments={'gz_args': ['-r ', world]}.items(),
+        condition=UnlessCondition(headless))
+    gazebo_headless = IncludeLaunchDescription(      # -s: server only, no GUI window
+        PythonLaunchDescriptionSource(gz_launch),
+        launch_arguments={'gz_args': ['-r -s --headless-rendering ', world]}.items(),
+        condition=IfCondition(headless))
     return LaunchDescription([
         DeclareLaunchArgument('world', default_value=default_world,
                               description='SDF world file'),

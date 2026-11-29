@@ -1,0 +1,12 @@
+run,started,success,total_time_s,failure_reason,to_target_ok,to_target_time_s,to_target_attempts,to_target_recoveries,photos_saved,home_ok,home_time_s,home_attempts,home_recoveries
+1,2026-11-29 03:55:49,True,23.2,,True,7.1,1,0,4,True,8.5,1,0
+2,2026-11-29 03:56:42,True,21.9,,True,5.9,1,0,4,True,8.6,1,0
+3,2026-11-29 03:57:36,True,22.5,,True,6.2,1,0,4,True,8.9,1,0
+4,2026-11-29 03:58:22,True,22.3,,True,6.0,1,0,4,True,8.7,1,0
+5,2026-11-29 03:59:13,True,22.2,,True,6.0,1,0,4,True,8.7,1,0
+6,2026-11-29 04:00:00,True,22.5,,True,6.2,1,0,4,True,8.7,1,0
+7,2026-11-29 04:00:48,True,23.0,,True,6.2,1,0,4,True,9.0,1,0
+8,2026-11-29 04:01:36,True,22.7,,True,6.2,1,0,4,True,8.9,1,0
+9,2026-11-29 04:02:30,True,22.6,,True,6.1,1,0,4,True,9.0,1,0
+10,2026-11-29 04:03:18,True,22.2,,True,6.0,1,0,4,True,8.8,1,0
+1,2026-11-29 05:16:35,True,23.3,,True,6.7,1,0,4,True,8.5,1,0
